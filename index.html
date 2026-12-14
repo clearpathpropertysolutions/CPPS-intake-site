@@ -194,6 +194,13 @@
     .footer-logo { width: 206px; height: 80px; object-fit: contain; }
     .footer-contact { display: flex; gap: 20px; flex-wrap: wrap; }
     .footer-contact a { text-decoration: none; font-weight: 600; color: var(--pine-2); }
+
+    .sms-consent-boxes { margin: 16px 0 0; padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    .sms-consent-boxes h3 { margin: 0 0 12px; font-size: 17px; }
+    .sms-consent-boxes label { display: flex; gap: 12px; align-items: flex-start; margin: 12px 0; color: var(--muted); font-size: 14px; line-height: 1.55; cursor: pointer; }
+    .sms-consent-boxes input[type="checkbox"] { width: 20px; height: 20px; margin-top: 2px; flex: 0 0 auto; accent-color: var(--gold); }
+    .sms-consent-boxes .sms-links { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+    .sms-consent-boxes a { color: var(--pine-2); font-weight: 700; }
     .sms-consent-note { margin: 16px 0 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--muted); font-size: 14px; line-height: 1.55; }
     .sms-consent-note strong { color: var(--ink); }
     .sms-consent-note a { color: var(--pine-2); font-weight: 700; }
@@ -408,7 +415,12 @@
       <div class="shell form-layout">
         <div class="form-embed" aria-label="Seller Enquiry form">
           <iframe src="https://docs.google.com/forms/d/1K6UITPd5qnEMox6rI-UkTrqnQ2TYdNY-yvE6UVEIMDk/viewform?embedded=true" title="Seller Enquiry" loading="lazy">Loading Seller Enquiry…</iframe>
-          <p class="sms-consent-note"><strong>Text messages are optional.</strong> We will only send recurring SMS where you have opted in. If you opt in, Clear Path Property Solutions may text you about your property enquiry, cash-offer review, appointments and follow-up. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of selling your property. See our <a href="sms-terms.html">SMS Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="sms-consent-boxes">
+            <h3>SMS consent (optional)</h3>
+            <label><input type="checkbox" name="sms-customer-care-seller" /> <span>I agree to receive SMS messages from Clear Path Property Solutions regarding my property enquiry, including responses, appointment updates, requested information, and transaction or status updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for assistance.</span></label>
+            <label><input type="checkbox" name="sms-marketing-seller" /> <span>I agree to receive recurring marketing and promotional SMS messages from Clear Path Property Solutions, including service-related offers and other promotional communications. Consent is not a condition of purchase or service. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for assistance.</span></label>
+            <p class="sms-links">Tick the same boxes in the form above so your choice is recorded when you submit. See our <a href="sms-terms.html">SMS Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+          </div>
         </div>
         <aside class="aside">
           <img class="aside-photo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-img="photo-sell" alt="House requiring renovation" />
@@ -426,7 +438,12 @@
       <div class="shell form-layout">
         <div class="form-embed" aria-label="Investor Buy Box form">
           <iframe src="https://docs.google.com/forms/d/1veN6CUFXXxto6wzHvan_w-4i31ADarFA_NGJes6S5PU/viewform?embedded=true" title="Investor Buy Box" loading="lazy">Loading Investor Buy Box…</iframe>
-          <p class="sms-consent-note"><strong>Text messages are optional.</strong> We will only send recurring SMS where you have opted in. If you opt in, Clear Path Property Solutions may text you about your Investor Buy Box, matching property opportunities, appointments and follow-up. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of buying property or receiving deal information by email or phone. See our <a href="sms-terms.html">SMS Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="sms-consent-boxes">
+            <h3>SMS consent (optional)</h3>
+            <label><input type="checkbox" name="sms-customer-care-buyer" /> <span>I agree to receive SMS messages from Clear Path Property Solutions regarding my Investor Buy Box enquiry, including responses, appointment updates, requested information, and transaction or status updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for assistance.</span></label>
+            <label><input type="checkbox" name="sms-marketing-buyer" /> <span>I agree to receive recurring marketing and promotional SMS messages from Clear Path Property Solutions, including service-related offers and other promotional communications. Consent is not a condition of purchase or service. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for assistance.</span></label>
+            <p class="sms-links">Tick the same boxes in the form above so your choice is recorded when you submit. See our <a href="sms-terms.html">SMS Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+          </div>
         </div>
         <aside class="aside">
           <img class="aside-photo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-img="photo-buybox" alt="Distressed two-storey investment property" />
